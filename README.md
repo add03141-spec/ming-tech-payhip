@@ -15,18 +15,20 @@ This site is independent from the other Ming Tech storefronts.
 | 2 | AI Content & SEO Automation Prompt Pack | $9 | https://payhip.com/b/MmlQE | assets/pins/ai-content-seo-pack-9.jpg | — |
 | 3 | Web Converter & Utility Tools Source Pack | $12 | https://payhip.com/b/zks1F | assets/pins/web-tools-grid-12.jpg | assets/pins/web-tools-no-ads-12.jpg |
 | 4 | Developer & SEO Micro-Tools Source Pack | $12 | https://payhip.com/b/wgfDv | assets/pins/dev-seo-micro-tools-12.jpg | — |
+| 5 | Minimalist Pinterest Pin & Social Media Template Kit | $14 | https://payhip.com/b/MiI7S | assets/pins/pinterest-template-kit-14.jpg | — |
+| 6 | Solo Creator & Digital Product Launch OS | $15 | https://payhip.com/b/o2ygU | assets/pins/solo-creator-launch-os-15.jpg | — |
 
 ## Structure
 
 ```
 index.html        Page markup, product cards, Pin Preview Gallery, FAQ, footer
 css/style.css     Mint-stone / charcoal-pine / forest emerald theme, mobile-first
-js/main.js        Category filter tabs (All / AI Agent & Prompts / Web Tools Source Code)
+js/main.js        Category filter tabs (All / AI Agent & Prompts / Web Tools Source Code / Design Templates / Creator Tools)
 favicon.svg       Hexagon "M" mark
 robots.txt        Allows all crawlers, points to sitemap.xml
 sitemap.xml       Lists the storefront URL
 .nojekyll         Serve files as-is on GitHub Pages
-assets/pins/      Six 1000×1500 Pinterest Pin images
+assets/pins/      Eight 1000×1500 Pinterest Pin images
 ```
 
 ## Design
