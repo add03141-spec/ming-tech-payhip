@@ -17,6 +17,8 @@ This site is independent from the other Ming Tech storefronts.
 | 4 | Developer & SEO Micro-Tools Source Pack | $12 | https://payhip.com/b/wgfDv | assets/pins/dev-seo-micro-tools-12.jpg | — |
 | 5 | Minimalist Pinterest Pin & Social Media Template Kit | $14 | https://payhip.com/b/MiI7S | assets/pins/pinterest-template-kit-14.jpg | — |
 | 6 | Solo Creator & Digital Product Launch OS | $15 | https://payhip.com/b/o2ygU | assets/pins/solo-creator-launch-os-15.jpg | — |
+| 7 | Digital Product Mockup & Store Cover Template Kit | $14 | https://payhip.com/b/GIL89 | assets/pins/product-mockup-cover-kit-14.jpg | — |
+| 8 | Creator Email List & Audience Growth OS | $15 | https://payhip.com/b/QGsjp | assets/pins/email-growth-os-15.jpg | — |
 
 ## Structure
 
@@ -28,7 +30,7 @@ favicon.svg       Hexagon "M" mark
 robots.txt        Allows all crawlers, points to sitemap.xml
 sitemap.xml       Lists the storefront URL
 .nojekyll         Serve files as-is on GitHub Pages
-assets/pins/      Eight 1000×1500 Pinterest Pin images
+assets/pins/      Ten 1000×1500 Pinterest Pin images
 ```
 
 ## Design
