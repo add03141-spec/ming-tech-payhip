@@ -21,23 +21,28 @@ This site is independent from the other Ming Tech storefronts.
 | 8 | Creator Email List & Audience Growth OS | $15 | https://payhip.com/b/QGsjp | assets/pins/email-growth-os-15.jpg | — |
 | 9 | 2027 Personal Budget & Debt Payoff Planner | $15 | https://payhip.com/b/ZOVlN | assets/pins/budget-debt-planner-15.jpg | — |
 | 10 | Brand Identity Kit Template Set | $14 | https://payhip.com/b/I4bBG | assets/pins/brand-identity-kit-14.jpg | — |
+| 11 | Freelancer Bookkeeping & Tax Savings Spreadsheet | $15 | https://payhip.com/b/zIoqD | assets/pins/freelancer-tax-tracker-15.jpg | — |
+| 12 | Business Card, Letterhead & Invoice Template Set | $14 | https://payhip.com/b/n70bY | assets/pins/business-stationery-14.jpg | — |
 
 ### New product details
 
 - **2027 Personal Budget & Debt Payoff Planner** (Finance Planners) — $15 USD one-time purchase, 18 files; commercial and personal use license; no resale or redistribution of the files. This is a planning tool, not financial advice.
 - **Brand Identity Kit Template Set** (Design Templates) — $14 USD one-time purchase, 49 files; MIT license with commercial use.
 
+- **Freelancer Bookkeeping & Tax Savings Spreadsheet** (Finance Planners) — $15 USD one-time purchase, 21 files; commercial and personal use license; no resale or redistribution of the files. This is a planning tool, not financial or tax advice.
+- **Business Card, Letterhead & Invoice Template Set** (Design Templates) — $14 USD one-time purchase, 47 files; MIT license with commercial use.
+
 ## Structure
 
 ```
-index.html        Page markup, 10 product cards in five categories, Pin Preview Gallery (12 images), FAQ, footer
+index.html        Page markup, 12 product cards in five categories, Pin Preview Gallery (14 images), FAQ, footer
 css/style.css     Mint-stone / charcoal-pine / forest emerald theme, mobile-first
 js/main.js        Category filter tabs (All / AI Agent & Prompts / Web Tools Source Code / Design Templates / Creator Tools / Finance Planners)
 favicon.svg       Hexagon "M" mark
 robots.txt        Allows all crawlers, points to sitemap.xml
 sitemap.xml       Lists the storefront URL
 .nojekyll         Serve files as-is on GitHub Pages
-assets/pins/      Twelve 1000×1500 Pinterest Pin images
+assets/pins/      Fourteen 1000×1500 Pinterest Pin images
 ```
 
 ## Design
