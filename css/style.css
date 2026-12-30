@@ -189,3 +189,25 @@ section { scroll-margin-top: 80px; }
   html { scroll-behavior: auto; }
   .btn { transition: none; }
 }
+
+/* --- Design optimization pass (2026-12-31): trust strip, filter affordance,
+   focus visibility, tap targets, spacing hierarchy --- */
+:focus-visible { outline: 3px solid #B45309; outline-offset: 3px; border-radius: 6px; }
+.kits, .pins, .faq { scroll-margin-top: 92px; }
+.trust-strip { background: #e3efe6; border-top: 1px solid #c9dccf; border-bottom: 1px solid #c9dccf; }
+.trust-strip-inner { display: grid; gap: 10px; padding-top: 18px; padding-bottom: 18px; }
+.trust-strip p { margin: 0; display: flex; flex-direction: column; gap: 2px; font-size: 0.94rem; color: #43524a; }
+.trust-strip strong { color: #123524; font-size: 0.98rem; }
+.category-nav-label { margin: 0 0 10px; font-size: 12.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #1B4332; }
+.filter-tabs { padding-bottom: 14px; margin-bottom: 20px; }
+.filter-tab { min-height: 46px; }
+.filter-tab:hover { border-color: #1B4332; background: #e3efe6; }
+.site-footer li a { min-height: 44px; }
+.product-grid { gap: 26px; }
+.section-lead { max-width: 68ch; line-height: 1.7; }
+@media (min-width: 720px) {
+  .trust-strip-inner { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+}
+@media (max-width: 719px) {
+  .filter-tabs { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: thin; padding-left: 2px; padding-right: 2px; }
+}
