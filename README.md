@@ -25,6 +25,8 @@ This site is independent from the other Ming Tech storefronts.
 | 12 | Business Card, Letterhead & Invoice Template Set | $14 | https://payhip.com/b/n70bY | assets/pins/business-stationery-14.jpg | — |
 | 13 | Valentine's Day Watercolor Clipart Pack | $11 | https://payhip.com/b/6M2Jd | assets/pins/valentine-clipart-11.jpg | — |
 | 14 | Vintage Botanical Junk Journal Printable Kit | $12 | https://payhip.com/b/Q7dZk | assets/pins/vintage-botanical-ephemera-12.jpg | — |
+| 15 | Kyoto Sakura Teahouse 3D Paper Diorama Kit | $9 | https://payhip.com/b/xDb4X | assets/pins/kyoto-teahouse-diorama-9.jpg | — |
+| 16 | Spring Garden Paper Doll Dress-Up Kit | $8 | https://payhip.com/b/t3D4y | assets/pins/spring-paper-doll-8.jpg | — |
 
 ### New product details
 
@@ -36,18 +38,20 @@ This site is independent from the other Ming Tech storefronts.
 
 - **Valentine's Day Watercolor Clipart Pack** (Printables & Clipart) — $11 USD one-time purchase, 24 files; commercial and personal use for your own crafts and client designs; no resale, sharing, sublicensing, or redistribution of the files themselves, original or modified.
 - **Vintage Botanical Junk Journal Printable Kit** (Printables & Clipart) — $12 USD one-time purchase, 24 files; commercial and personal use for your own crafts and client designs; no resale, sharing, sublicensing, or redistribution of the files themselves, original or modified.
+- **Kyoto Sakura Teahouse 3D Paper Diorama Kit** (Printables & Clipart) — $9 USD one-time purchase, 13 files; commercial and personal use; no resale, sharing, sublicensing, or redistribution of the digital files themselves, original or modified.
+- **Spring Garden Paper Doll Dress-Up Kit** (Printables & Clipart) — $8 USD one-time purchase, 13 files; commercial and personal use; no resale, sharing, sublicensing, or redistribution of the digital files themselves, original or modified.
 
 ## Structure
 
 ```
-index.html        Page markup, 14 product cards in six categories, Pin Preview Gallery (16 images), FAQ, footer
+index.html        Page markup, 17 product cards in six categories, Pin Preview Gallery (18 images), FAQ, footer
 css/style.css     Mint-stone / charcoal-pine / forest emerald theme, mobile-first
 js/main.js        Category filter tabs (All / AI Agent & Prompts / Web Tools Source Code / Design Templates / Creator Tools / Finance Planners / Printables & Clipart)
 favicon.svg       Hexagon "M" mark
 robots.txt        Allows all crawlers, points to sitemap.xml
 sitemap.xml       Lists the storefront URL
 .nojekyll         Serve files as-is on GitHub Pages
-assets/pins/      Sixteen 1000×1500 Pinterest Pin images
+assets/pins/      Eighteen 1000×1500 Pinterest Pin images
 ```
 
 ## Design
