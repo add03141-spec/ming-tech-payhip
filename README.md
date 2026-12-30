@@ -23,6 +23,8 @@ This site is independent from the other Ming Tech storefronts.
 | 10 | Brand Identity Kit Template Set | $14 | https://payhip.com/b/I4bBG | assets/pins/brand-identity-kit-14.jpg | — |
 | 11 | Freelancer Bookkeeping & Tax Savings Spreadsheet | $15 | https://payhip.com/b/zIoqD | assets/pins/freelancer-tax-tracker-15.jpg | — |
 | 12 | Business Card, Letterhead & Invoice Template Set | $14 | https://payhip.com/b/n70bY | assets/pins/business-stationery-14.jpg | — |
+| 13 | Valentine's Day Watercolor Clipart Pack | $11 | https://payhip.com/b/6M2Jd | assets/pins/valentine-clipart-11.jpg | — |
+| 14 | Vintage Botanical Junk Journal Printable Kit | $12 | https://payhip.com/b/Q7dZk | assets/pins/vintage-botanical-ephemera-12.jpg | — |
 
 ### New product details
 
@@ -32,17 +34,20 @@ This site is independent from the other Ming Tech storefronts.
 - **Freelancer Bookkeeping & Tax Savings Spreadsheet** (Finance Planners) — $15 USD one-time purchase, 21 files; commercial and personal use license; no resale or redistribution of the files. This is a planning tool, not financial or tax advice.
 - **Business Card, Letterhead & Invoice Template Set** (Design Templates) — $14 USD one-time purchase, 47 files; MIT license with commercial use.
 
+- **Valentine's Day Watercolor Clipart Pack** (Printables & Clipart) — $11 USD one-time purchase, 24 files; commercial and personal use for your own crafts and client designs; no resale, sharing, sublicensing, or redistribution of the files themselves, original or modified.
+- **Vintage Botanical Junk Journal Printable Kit** (Printables & Clipart) — $12 USD one-time purchase, 24 files; commercial and personal use for your own crafts and client designs; no resale, sharing, sublicensing, or redistribution of the files themselves, original or modified.
+
 ## Structure
 
 ```
-index.html        Page markup, 12 product cards in five categories, Pin Preview Gallery (14 images), FAQ, footer
+index.html        Page markup, 14 product cards in six categories, Pin Preview Gallery (16 images), FAQ, footer
 css/style.css     Mint-stone / charcoal-pine / forest emerald theme, mobile-first
-js/main.js        Category filter tabs (All / AI Agent & Prompts / Web Tools Source Code / Design Templates / Creator Tools / Finance Planners)
+js/main.js        Category filter tabs (All / AI Agent & Prompts / Web Tools Source Code / Design Templates / Creator Tools / Finance Planners / Printables & Clipart)
 favicon.svg       Hexagon "M" mark
 robots.txt        Allows all crawlers, points to sitemap.xml
 sitemap.xml       Lists the storefront URL
 .nojekyll         Serve files as-is on GitHub Pages
-assets/pins/      Fourteen 1000×1500 Pinterest Pin images
+assets/pins/      Sixteen 1000×1500 Pinterest Pin images
 ```
 
 ## Design
