@@ -249,3 +249,15 @@ section { scroll-margin-top: 80px; }
 }
 .site-nav.is-open .nav-store { margin-left: 0; margin-top: 6px; justify-content: center; }
 @media (min-width: 960px) { .nav-toggle { display: none; } }
+
+/* Ebooks: full-width purchase button on mobile */
+@media (max-width: 767px) {
+  #homeowner-calm-energy-saving-system a.btn-buy {
+    display: flex;
+    width: 100%;
+    box-sizing: border-box;
+    justify-content: center;
+    align-items: center;
+    min-height: 48px;
+  }
+}
