@@ -31,6 +31,7 @@ This site is independent from the other Ming Tech storefronts.
 | 18 | Linden Serif — Editorial Display Font Family | $12 | https://payhip.com/b/KusZU | assets/pins/linden-serif-editorial-font-family-12.jpg | — |
 | 19 | Vintage Paris & Grand Tour Travel Ephemera Junk Journal Kit | $12 | https://payhip.com/b/cuN3O | assets/pins/vintage-paris-travel-ephemera-kit-12.jpg | — |
 | 20 | The First-Time Homeowner's Calm Maintenance System | $6.99 | https://payhip.com/b/ePFGj | assets/pins/first-time-homeowner-calm-maintenance-system-7.jpg | — |
+| 21 | The Homeowner's Calm Energy-Saving System | $6.99 | https://payhip.com/b/LciXW | assets/pins/homeowner-calm-energy-saving-system-7.jpg | — |
 
 ### New product details
 
@@ -48,18 +49,19 @@ This site is independent from the other Ming Tech storefronts.
 - **Linden Serif — Editorial Display Font Family** (Fonts & Typography) — $12 USD one-time purchase, 13 files; commercial and personal use for unlimited personal and client projects, logos, print goods, merchandise, and website or app embedding; no resale, sharing, sublicensing, or redistribution of the font files themselves, original or modified.
 - **Vintage Paris & Grand Tour Travel Ephemera Junk Journal Kit** (Printables & Clipart) — $12 USD one-time purchase, personal and small commercial use: print unlimited times and sell finished handmade journals and crafts; no resale, sharing, or redistribution of the digital files themselves; 48 files.
 - **The First-Time Homeowner's Calm Maintenance System** (Ebooks) — $6.99 USD one-time purchase, EPUB + 75-page PDF; personal use only; no resale or redistribution.
+- **The Homeowner's Calm Energy-Saving System** (Ebooks) — $6.99 USD one-time purchase, EPUB + 59-page PDF; personal use only; no resale or redistribution.
 
 ## Structure
 
 ```
-index.html        Page markup, 21 product cards in eight categories, Pin Preview Gallery (22 images), FAQ, footer
+index.html        Page markup, 22 product cards in eight categories, Pin Preview Gallery (23 images), FAQ, footer
 css/style.css     Mint-stone / charcoal-pine / forest emerald theme, mobile-first
 js/main.js        Category filter tabs (All / AI Agent & Prompts / Web Tools Source Code / Design Templates / Creator Tools / Finance Planners / Printables & Clipart / Fonts & Typography)
 favicon.svg       Hexagon "M" mark
 robots.txt        Allows all crawlers, points to sitemap.xml
 sitemap.xml       Lists the storefront URL
 .nojekyll         Serve files as-is on GitHub Pages
-assets/pins/      Twenty-two 1000×1500 Pinterest Pin images
+assets/pins/      Twenty-three 1000×1500 Pinterest Pin images
 ```
 
 ## Design
