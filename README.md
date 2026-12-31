@@ -29,6 +29,7 @@ This site is independent from the other Ming Tech storefronts.
 | 16 | Spring Garden Paper Doll Dress-Up Kit | $8 | https://payhip.com/b/t3D4y | assets/pins/spring-paper-doll-8.jpg | — |
 | 17 | Spring Wedding Watercolor Floral Clipart Bundle | $11 | https://payhip.com/b/vgaGJ | assets/pins/spring-wedding-watercolor-floral-clipart-11.jpg | — |
 | 18 | Linden Serif — Editorial Display Font Family | $12 | https://payhip.com/b/KusZU | assets/pins/linden-serif-editorial-font-family-12.jpg | — |
+| 19 | Vintage Paris & Grand Tour Travel Ephemera Junk Journal Kit | $12 | https://payhip.com/b/cuN3O | assets/pins/vintage-paris-travel-ephemera-kit-12.jpg | — |
 
 ### New product details
 
@@ -44,18 +45,19 @@ This site is independent from the other Ming Tech storefronts.
 - **Spring Garden Paper Doll Dress-Up Kit** (Printables & Clipart) — $8 USD one-time purchase, 13 files; commercial and personal use; no resale, sharing, sublicensing, or redistribution of the digital files themselves, original or modified.
 - **Spring Wedding Watercolor Floral Clipart Bundle** (Printables & Clipart) — $11 USD one-time purchase, 30 files; commercial and personal use for wedding stationery, cards, stickers, print-on-demand goods, packaging, and client designs; no resale, sharing, sublicensing, or redistribution of the digital clipart files themselves, original or modified.
 - **Linden Serif — Editorial Display Font Family** (Fonts & Typography) — $12 USD one-time purchase, 13 files; commercial and personal use for unlimited personal and client projects, logos, print goods, merchandise, and website or app embedding; no resale, sharing, sublicensing, or redistribution of the font files themselves, original or modified.
+- **Vintage Paris & Grand Tour Travel Ephemera Junk Journal Kit** (Printables & Clipart) — $12 USD one-time purchase, personal and small commercial use: print unlimited times and sell finished handmade journals and crafts; no resale, sharing, or redistribution of the digital files themselves; 48 files.
 
 ## Structure
 
 ```
-index.html        Page markup, 19 product cards in seven categories, Pin Preview Gallery (20 images), FAQ, footer
+index.html        Page markup, 20 product cards in seven categories, Pin Preview Gallery (21 images), FAQ, footer
 css/style.css     Mint-stone / charcoal-pine / forest emerald theme, mobile-first
 js/main.js        Category filter tabs (All / AI Agent & Prompts / Web Tools Source Code / Design Templates / Creator Tools / Finance Planners / Printables & Clipart / Fonts & Typography)
 favicon.svg       Hexagon "M" mark
 robots.txt        Allows all crawlers, points to sitemap.xml
 sitemap.xml       Lists the storefront URL
 .nojekyll         Serve files as-is on GitHub Pages
-assets/pins/      Twenty 1000×1500 Pinterest Pin images
+assets/pins/      Twenty-one 1000×1500 Pinterest Pin images
 ```
 
 ## Design
