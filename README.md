@@ -32,6 +32,7 @@ This site is independent from the other Ming Tech storefronts.
 | 19 | Vintage Paris & Grand Tour Travel Ephemera Junk Journal Kit | $12 | https://payhip.com/b/cuN3O | assets/pins/vintage-paris-travel-ephemera-kit-12.jpg | — |
 | 20 | The First-Time Homeowner's Calm Maintenance System | $6.99 | https://payhip.com/b/ePFGj | assets/pins/first-time-homeowner-calm-maintenance-system-7.jpg | — |
 | 21 | The Homeowner's Calm Energy-Saving System | $6.99 | https://payhip.com/b/LciXW | assets/pins/homeowner-calm-energy-saving-system-7.jpg | — |
+| 22 | The Everyday Calm Decluttering System | $6.99 | https://payhip.com/b/2g9en | assets/pins/everyday-calm-decluttering-system-8.jpg | — |
 
 ### New product details
 
@@ -50,18 +51,19 @@ This site is independent from the other Ming Tech storefronts.
 - **Vintage Paris & Grand Tour Travel Ephemera Junk Journal Kit** (Printables & Clipart) — $12 USD one-time purchase, personal and small commercial use: print unlimited times and sell finished handmade journals and crafts; no resale, sharing, or redistribution of the digital files themselves; 48 files.
 - **The First-Time Homeowner's Calm Maintenance System** (Ebooks) — $6.99 USD one-time purchase, EPUB + 75-page PDF; personal use only; no resale or redistribution.
 - **The Homeowner's Calm Energy-Saving System** (Ebooks) — $6.99 USD one-time purchase, EPUB + 59-page PDF; personal use only; no resale or redistribution.
+- **The Everyday Calm Decluttering System** (Ebooks) — $6.99 USD one-time purchase, EPUB + 56-page PDF; personal use only; no resale or redistribution.
 
 ## Structure
 
 ```
-index.html        Page markup, 22 product cards in eight categories, Pin Preview Gallery (23 images), FAQ, footer
+index.html        Page markup, 23 product cards in eight categories, Pin Preview Gallery (24 images), FAQ, footer
 css/style.css     Mint-stone / charcoal-pine / forest emerald theme, mobile-first
 js/main.js        Category filter tabs (All / AI Agent & Prompts / Web Tools Source Code / Design Templates / Creator Tools / Finance Planners / Printables & Clipart / Fonts & Typography)
 favicon.svg       Hexagon "M" mark
 robots.txt        Allows all crawlers, points to sitemap.xml
 sitemap.xml       Lists the storefront URL
 .nojekyll         Serve files as-is on GitHub Pages
-assets/pins/      Twenty-three 1000×1500 Pinterest Pin images
+assets/pins/      Twenty-four 1000×1500 Pinterest Pin images
 ```
 
 ## Design
