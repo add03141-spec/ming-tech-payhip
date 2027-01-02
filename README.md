@@ -26,6 +26,7 @@ This site is independent from the other Ming Tech storefronts.
 | 13 | Valentine's Day Watercolor Clipart Pack | $11 | https://payhip.com/b/6M2Jd | assets/pins/valentine-clipart-11.jpg | — |
 | 14 | Vintage Botanical Junk Journal Printable Kit | $12 | https://payhip.com/b/Q7dZk | assets/pins/vintage-botanical-ephemera-12.jpg | — |
 | 15 | Kyoto Sakura Teahouse 3D Paper Diorama Kit | $9 | https://payhip.com/b/xDb4X | assets/pins/kyoto-teahouse-diorama-9.jpg | — |
+| 24 | Vintage Valentine Bakery 3D Paper Diorama Kit | $9 | https://payhip.com/b/7gmJl | assets/pins/vintage-valentine-bakery-3d-diorama-kit.jpg | — |
 | 16 | Spring Garden Paper Doll Dress-Up Kit | $8 | https://payhip.com/b/t3D4y | assets/pins/spring-paper-doll-8.jpg | — |
 | 17 | Spring Wedding Watercolor Floral Clipart Bundle | $11 | https://payhip.com/b/vgaGJ | assets/pins/spring-wedding-watercolor-floral-clipart-11.jpg | — |
 | 18 | Linden Serif — Editorial Display Font Family | $12 | https://payhip.com/b/KusZU | assets/pins/linden-serif-editorial-font-family-12.jpg | — |
@@ -45,6 +46,7 @@ This site is independent from the other Ming Tech storefronts.
 - **Valentine's Day Watercolor Clipart Pack** (Printables & Clipart) — $11 USD one-time purchase, 24 files; commercial and personal use for your own crafts and client designs; no resale, sharing, sublicensing, or redistribution of the files themselves, original or modified.
 - **Vintage Botanical Junk Journal Printable Kit** (Printables & Clipart) — $12 USD one-time purchase, 24 files; commercial and personal use for your own crafts and client designs; no resale, sharing, sublicensing, or redistribution of the files themselves, original or modified.
 - **Kyoto Sakura Teahouse 3D Paper Diorama Kit** (Printables & Clipart) — $9 USD one-time purchase, 13 files; commercial and personal use; no resale, sharing, sublicensing, or redistribution of the digital files themselves, original or modified.
+- **Vintage Valentine Bakery 3D Paper Diorama Kit** (Printables & Clipart) — $9 USD one-time purchase, 21 files; personal use, including giving and selling handmade finished physical crafts; no resale, sharing, or redistribution of the digital files themselves, original or modified.
 - **Spring Garden Paper Doll Dress-Up Kit** (Printables & Clipart) — $8 USD one-time purchase, 13 files; commercial and personal use; no resale, sharing, sublicensing, or redistribution of the digital files themselves, original or modified.
 - **Spring Wedding Watercolor Floral Clipart Bundle** (Printables & Clipart) — $11 USD one-time purchase, 30 files; commercial and personal use for wedding stationery, cards, stickers, print-on-demand goods, packaging, and client designs; no resale, sharing, sublicensing, or redistribution of the digital clipart files themselves, original or modified.
 - **Linden Serif — Editorial Display Font Family** (Fonts & Typography) — $12 USD one-time purchase, 13 files; commercial and personal use for unlimited personal and client projects, logos, print goods, merchandise, and website or app embedding; no resale, sharing, sublicensing, or redistribution of the font files themselves, original or modified.
@@ -56,14 +58,14 @@ This site is independent from the other Ming Tech storefronts.
 ## Structure
 
 ```
-index.html        Page markup, 23 product cards in eight categories, Pin Preview Gallery (24 images), FAQ, footer
+index.html        Page markup, 24 product cards in eight categories, Pin Preview Gallery (25 images), FAQ, footer
 css/style.css     Mint-stone / charcoal-pine / forest emerald theme, mobile-first
 js/main.js        Category filter tabs (All / AI Agent & Prompts / Web Tools Source Code / Design Templates / Creator Tools / Finance Planners / Printables & Clipart / Fonts & Typography)
 favicon.svg       Hexagon "M" mark
 robots.txt        Allows all crawlers, points to sitemap.xml
 sitemap.xml       Lists the storefront URL
 .nojekyll         Serve files as-is on GitHub Pages
-assets/pins/      Twenty-four 1000×1500 Pinterest Pin images
+assets/pins/      Twenty-five 1000×1500 Pinterest Pin images
 ```
 
 ## Design
